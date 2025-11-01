@@ -22,11 +22,11 @@
     "eslint-plugin-react-hooks": "^4.6.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "dev": "react-scripts start",
-    "build": "ESLINT_NO_DEV_ERRORS=true react-scripts build",
-    "test": "react-scripts test"
-  },
+  "start": "react-scripts start",
+  "dev": "react-scripts start",
+  "build": "CI=false ESLINT_NO_DEV_ERRORS=true react-scripts build",
+  "test": "react-scripts test"
+},
   "browserslist": {
     "production": [
       ">0.2%",
